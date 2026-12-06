@@ -292,18 +292,27 @@ Neural Networks · Genetic Algorithms · IoT · Digital Signal Processing · Web
 </details>
 
 ---
-
 ## 📈 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sardermdasif20&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" height="170" alt="GitHub statistics">
+<a href="https://github.com/sardermdasif20">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=sardermdasif20&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true"
+    height="170"
+    alt="GitHub Statistics"
+  />
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sardermdasif20&layout=compact&hide_border=true&theme=github_dark&langs_count=8" height="170" alt="Most used languages">
+<a href="https://github.com/sardermdasif20">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=sardermdasif20&layout=compact&hide_border=true&theme=github_dark&langs_count=8"
+    height="170"
+    alt="Most Used Languages"
+  />
+</a>
 
 </div>
-
----
 
 ## 🎯 What I'm Working Towards
 
