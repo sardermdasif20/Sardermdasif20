@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # 👋 Hi, I'm Asif
 
@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://github.com/sardermdasif20">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub">
   </a>
   <a href="https://github.com/sardermdasif20/LogSentinel">
     <img src="https://img.shields.io/badge/Featured-LogSentinel-238636?style=for-the-badge&logo=shielddotio&logoColor=white" alt="LogSentinel">
@@ -18,7 +18,7 @@
   </a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+practical+cybersecurity+tools;Engineering+with+Python+%26+C%2B%2B;Analyzing+events+and+detecting+patterns;Learning+by+building%2C+testing+%26+debugging" alt="Animated introduction">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+practical+cybersecurity+tools;Engineering+with+Python+%26+C%2B%2B;Learning+by+building%2C+testing+%26+debugging" alt="Animated introduction">
 
 <br>
 
@@ -34,33 +34,29 @@
 <tr>
 <td width="60%" valign="top">
 
-I'm an **Information Engineering student at POLITEHNICA University of Bucharest, Romania**, interested in building practical software and understanding how systems work.
+Information Engineering student at **POLITEHNICA University of Bucharest, Romania**.
 
-My main focus is **cybersecurity**, supported by software engineering, data analytics, and application development.
+Interested in building practical software, understanding systems, and exploring cybersecurity.
 
-I enjoy turning ideas into working projects, investigating problems, writing tests, and improving code through iteration.
-
-**Currently focused on:**
-
-* 🔐 Security log analysis and threat detection
-* 🐍 Python development and automated testing
-* ⚙️ C++ systems programming and protocol diagnostics
-* 📊 Structured data processing and reporting
-* 🌐 Networking, APIs, and application architecture
+**Main interests:**
+- 🔐 Cybersecurity & Computer Networks
+- 💻 Software & Embedded Systems
+- 📊 Data Analytics & AI
+- 🌐 Web Development & IoT
 
 </td>
 <td width="40%" valign="top">
 
 ### ⚡ Quick Facts
 
-|    |                                 |
-| -- | ------------------------------- |
-| 🎓 | Information Engineering         |
-| 📍 | Romania                         |
-| 🔐 | Primary interest: Cybersecurity |
-| 💻 | Python & C++                    |
-| 🧪 | Testing & debugging             |
-| 🚀 | Project-based learning          |
+| | |
+|---|---|
+| 🎓 | Information Engineering |
+| 📍 | Romania |
+| 🔐 | Cybersecurity |
+| 💻 | Python & C++ |
+| 🧪 | Testing & Debugging |
+| 🚀 | Building Projects |
 
 </td>
 </tr>
@@ -79,7 +75,7 @@ I enjoy turning ideas into working projects, investigating problems, writing tes
 <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
 <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
 
-### Tools & Engineering
+### Tools
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake">
@@ -94,35 +90,27 @@ I enjoy turning ideas into working projects, investigating problems, writing tes
 <td width="50%" valign="top">
 
 **🔐 Cybersecurity**
-
-* Security event analysis
-* Rule-based threat detection
-* Network security concepts
-* Investigation reporting
+- Threat detection
+- Security analysis
+- Network security
 
 **📊 Data Analytics**
-
-* Structured data processing
-* Event statistics
-* Pattern analysis
-* Report generation
+- Data processing
+- Pattern analysis
+- Reporting
 
 </td>
 <td width="50%" valign="top">
 
 **💻 Software Engineering**
-
-* Modular programming
-* Object-oriented design
-* Automated testing
-* Build systems and debugging
+- C++ systems programming
+- Algorithms & testing
+- Debugging
 
 **🌐 Application Development**
-
-* Python applications
-* Command-line interfaces
-* Interactive dashboards
-* APIs and web technologies
+- Python applications
+- Web technologies
+- APIs & dashboards
 
 </td>
 </tr>
@@ -139,30 +127,25 @@ I enjoy turning ideas into working projects, investigating problems, writing tes
 <h3 align="center">🔐 LogSentinel</h3>
 
 <p align="center">
-  <a href="https://github.com/sardermdasif20/LogSentinel">
-    <img src="https://img.shields.io/badge/Cybersecurity-Security_Analytics-238636?style=for-the-badge" alt="Security analytics">
-  </a>
+<img src="https://img.shields.io/badge/Cybersecurity-Security_Analytics-238636?style=for-the-badge" alt="Security analytics">
 </p>
 
-**Security Log Analysis & Threat Detection Platform**
+**Security Log Analysis & Threat Detection**
 
-A Python application that processes security logs, identifies suspicious activity through deterministic detection rules, and generates investigation reports.
+Detects suspicious login activity and analyzes security logs.
 
-**Key features**
+- Failed-login detection
+- Password-spraying detection
+- JSON reports
+- Interactive dashboard
+- Automated tests
 
-* Security event parsing and classification
-* Repeated failed-login detection
-* Password-spraying detection
-* Detection of successful logins following repeated failures
-* JSON reports and an interactive dashboard
-* Automated test suite and code-quality checks
-
-**Stack:** Python · pytest · Ruff · Streamlit · Git
+**Stack:** Python · Streamlit · pytest
 
 <p align="center">
-  <a href="https://github.com/sardermdasif20/LogSentinel">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github" alt="Explore LogSentinel">
-  </a>
+<a href="https://github.com/sardermdasif20/LogSentinel">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github" alt="Explore LogSentinel">
+</a>
 </p>
 
 </td>
@@ -171,30 +154,25 @@ A Python application that processes security logs, identifies suspicious activit
 <h3 align="center">⚙️ UARTDiag</h3>
 
 <p align="center">
-  <a href="https://github.com/sardermdasif20/UARTDiag">
-    <img src="https://img.shields.io/badge/C%2B%2B-Protocol_Diagnostics-007ACC?style=for-the-badge&logo=cplusplus" alt="C++ protocol diagnostics">
-  </a>
+<img src="https://img.shields.io/badge/C%2B%2B-Protocol_Diagnostics-007ACC?style=for-the-badge&logo=cplusplus" alt="C++ diagnostics">
 </p>
 
-**C++17 UART Protocol Diagnostics & Fault Analysis**
+**UART Protocol Diagnostics & Fault Analysis**
 
-A systems-programming project for handling protocol frames, validating data integrity, and diagnosing communication faults.
+A C++ tool for validating UART frames and analyzing communication faults.
 
-**Key features**
+- Frame encoding and decoding
+- CRC validation
+- Payload validation
+- Fault diagnostics
+- Automated tests
 
-* Protocol frame encoding and decoding
-* CRC validation
-* Frame and payload validation
-* Diagnostic and fault-analysis functionality
-* CMake build configuration
-* Automated tests with GoogleTest
-
-**Stack:** C++17 · CMake · GoogleTest · Git
+**Stack:** C++17 · CMake · GoogleTest
 
 <p align="center">
-  <a href="https://github.com/sardermdasif20/UARTDiag">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github" alt="Explore UARTDiag">
-  </a>
+<a href="https://github.com/sardermdasif20/UARTDiag">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github" alt="Explore UARTDiag">
+</a>
 </p>
 
 </td>
@@ -205,44 +183,111 @@ A systems-programming project for handling protocol frames, validating data inte
 
 ### 💻 More Code
 
-Explore my [C++ Playground](https://github.com/sardermdasif20/cpp-playground) for programming experiments, algorithms, and problem-solving practice.
+[**C++ Playground**](https://github.com/sardermdasif20/cpp-playground) · Algorithms · Programming Experiments
 
 </div>
 
 ---
 
-## 🎓 Academic Background
+## 🧪 Additional Projects & Experiments
 
-My Information Engineering studies include:
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🛡️ CYBER//SHIFT</h3>
+
+**SOC Defense Simulator**
+
+Interactive cybersecurity simulation focused on SOC operations.
+
+**HTML · CSS · JavaScript**
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/Cyber-Shift">
+<img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore CYBER SHIFT">
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">👁️ SOUL//SIGNAL</h3>
+
+**Ghost Protocol: Afterimage**
+
+Cybersecurity investigation game with defensive security missions.
+
+**HTML · CSS · JavaScript**
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/Soul-Signal">
+<img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore SOUL SIGNAL">
+</a>
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🌐 CYBERNET 3D</h3>
+
+**Isometric Datacenter Simulator**
+
+3D datacenter environment with simulated cybersecurity incidents.
+
+**C++17 · Python · ctypes**
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/cyber-netrunner-3d">
+<img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore CYBERNET 3D">
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🎮 AI SLOP PROJECT</h3>
+
+**Browser Game Collection**
+
+Experimental games across adventure, horror, action, and cybersecurity.
+
+**HTML5 · CSS · JavaScript · Three.js**
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/ai-slop-project">
+<img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore game collection">
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎓 Academic Background
 
 <details>
 <summary><b>💻 Software & Computer Science</b></summary>
 
-* Programming and programming paradigms
-* Data structures and algorithms
-* Software engineering and design
-* Formal languages and compilers
+Programming · Algorithms · Data Structures · Software Engineering
 
 </details>
 
 <details>
 <summary><b>🌐 Systems, Networks & Security</b></summary>
 
-* Computer architecture
-* Computer networks
-* Distributed and parallel algorithms
-* Integrated security
+Computer Architecture · Computer Networks · Distributed Systems · Security
 
 </details>
 
 <details>
 <summary><b>🤖 Intelligent & Emerging Technologies</b></summary>
 
-* Neural networks and genetic algorithms
-* Digital signal processing
-* Internet of Things
-* Web and mobile application development
-* Bioinformatics
+Neural Networks · Genetic Algorithms · IoT · Digital Signal Processing · Web & Mobile Development
 
 </details>
 
@@ -268,28 +313,28 @@ My Information Engineering studies include:
 
 ### 🔐 Security
 
-Developing practical skills in log analysis, threat detection, and security engineering.
+Threat Detection & Cybersecurity
 
 </td>
 <td align="center" width="25%" valign="top">
 
 ### 💻 Engineering
 
-Building reliable software with clear structure, testing, and maintainable code.
+Reliable Software & Systems
 
 </td>
 <td align="center" width="25%" valign="top">
 
 ### 📊 Analytics
 
-Learning to transform structured data into useful insights and reports.
+Data & Intelligent Systems
 
 </td>
 <td align="center" width="25%" valign="top">
 
 ### 🌐 Applications
 
-Exploring useful applications, APIs, dashboards, and web technologies.
+IoT, Web & Development
 
 </td>
 </tr>
@@ -301,16 +346,16 @@ Exploring useful applications, APIs, dashboards, and web technologies.
 
 <div align="center">
 
-I'm interested in learning, collaborating, and contributing to practical software and cybersecurity projects.
+Interested in software, cybersecurity, and collaborative projects.
 
 <a href="https://github.com/sardermdasif20">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github" alt="Visit my GitHub">
+<img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github" alt="Visit my GitHub">
 </a>
 
 <br><br>
 
 **Learn → Build → Test → Debug → Improve**
 
-<sub>Thanks for visiting my profile. Feel free to explore my projects!</sub>
+<sub>Thanks for visiting my profile!</sub>
 
 </div>
