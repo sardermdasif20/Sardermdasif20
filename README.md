@@ -36,7 +36,7 @@
 
 Information Engineering student at **POLITEHNICA University of Bucharest, Romania**.
 
-Interested in building practical software, understanding systems, and exploring cybersecurity.
+I like figuring out why a system behaved the way it did. My projects use authentication logs to explain suspicious sign-ins, serial frames to diagnose communication faults, and sensor readings to track what happens in a room.
 
 **Main interests:**
 - 🔐 Cybersecurity & Computer Networks
@@ -132,7 +132,7 @@ Interested in building practical software, understanding systems, and exploring 
 
 **Security Log Analysis & Threat Detection**
 
-Detects suspicious login activity and analyzes security logs.
+Turns authentication logs into investigation reports that link suspicious login patterns to the events behind them.
 
 - Failed-login detection
 - Password-spraying detection
@@ -159,7 +159,7 @@ Detects suspicious login activity and analyzes security logs.
 
 **UART Protocol Diagnostics & Fault Analysis**
 
-A C++ tool for validating UART frames and analyzing communication faults.
+Decodes serial byte streams and checks frame lengths and CRCs. A built-in simulator lets you investigate damaged frames without a UART device.
 
 - Frame encoding and decoding
 - CRC validation
@@ -178,6 +178,13 @@ A C++ tool for validating UART frames and analyzing communication faults.
 </td>
 </tr>
 </table>
+
+### Networking & IoT applications
+
+| Project | What you can do |
+| --- | --- |
+| [Subnet Coach](https://github.com/sardermdasif20/subnet-coach) · Flutter | Plan an IPv4 network, check device addresses and gateways, and practice subnetting with a campus lab. The planner and exercises work without an API key. |
+| [Habitat](https://github.com/sardermdasif20/Habitat_app) · Flutter, ESP32, MQTT | Explore temperature and humidity by room on a sample floor plan, or connect an ESP32 sensor and set thresholds for alerts. |
 
 <div align="center">
 
