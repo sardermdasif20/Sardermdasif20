@@ -188,6 +188,10 @@ Decodes serial byte streams and checks frame lengths and CRCs. A built-in simula
 
 <div align="center">
 
+### More applications
+
+[Provision](https://github.com/sardermdasif20/Provision_app) is my local-first Flutter app for tracking spending, comparing prices, and modeling savings in RON, EUR, and USD.
+
 ### 💻 More Code
 
 [**C++ Playground**](https://github.com/sardermdasif20/cpp-playground) · Algorithms · Programming Experiments
