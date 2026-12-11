@@ -120,32 +120,42 @@ I like figuring out why a system behaved the way it did. My projects use authent
 
 ## 🚀 Featured Projects
 
-<table>
+<div align="center">
+
+*Practical engineering · Security · Connected systems · Modern applications*
+
+</div>
+
+### 🔐 Security & Systems Engineering
+
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 <h3 align="center">🔐 LogSentinel</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Cybersecurity-Security_Analytics-238636?style=for-the-badge" alt="Security analytics">
+<img src="https://img.shields.io/badge/Security%20Analytics-238636?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Security Analytics">
 </p>
 
-**Security Log Analysis & Threat Detection**
+<strong>Security Log Analysis & Threat Detection</strong>
 
-Turns authentication logs into investigation reports that link suspicious login patterns to the events behind them.
+<p>Turns authentication logs into investigation reports that link suspicious login patterns to the events behind them.</p>
 
-- Failed-login detection
-- Password-spraying detection
-- JSON reports
-- Interactive dashboard
-- Automated tests
+<ul>
+<li>Failed-login & password-spraying detection</li>
+<li>JSON reports & interactive dashboard</li>
+<li>Automated tests</li>
+</ul>
 
-**Stack:** Python · Streamlit · pytest
+<p><strong>Stack</strong><br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest">
+</p>
 
 <p align="center">
-<a href="https://github.com/sardermdasif20/LogSentinel">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github" alt="Explore LogSentinel">
-</a>
+<a href="https://github.com/sardermdasif20/LogSentinel"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-238636?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore LogSentinel"></a>
 </p>
 
 </td>
@@ -154,49 +164,165 @@ Turns authentication logs into investigation reports that link suspicious login 
 <h3 align="center">⚙️ UARTDiag</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/C%2B%2B-Protocol_Diagnostics-007ACC?style=for-the-badge&logo=cplusplus" alt="C++ diagnostics">
+<img src="https://img.shields.io/badge/Protocol%20Diagnostics-007ACC?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="Protocol Diagnostics">
 </p>
 
-**UART Protocol Diagnostics & Fault Analysis**
+<strong>UART Protocol Diagnostics & Fault Analysis</strong>
 
-Decodes serial byte streams and checks frame lengths and CRCs. A built-in simulator lets you investigate damaged frames without a UART device.
+<p>Decodes serial byte streams and checks frame lengths and CRCs. Investigate damaged frames using a built-in simulator without a UART device.</p>
 
-- Frame encoding and decoding
-- CRC validation
-- Payload validation
-- Fault diagnostics
-- Automated tests
+<ul>
+<li>Frame encoding & decoding</li>
+<li>CRC and payload validation</li>
+<li>Fault diagnostics & automated tests</li>
+</ul>
 
-**Stack:** C++17 · CMake · GoogleTest
+<p><strong>Stack</strong><br>
+<img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++17">
+<img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&amp;logo=cmake&amp;logoColor=white" alt="CMake">
+<img src="https://img.shields.io/badge/GoogleTest-4285F4?style=flat-square&amp;logo=google&amp;logoColor=white" alt="GoogleTest">
+</p>
 
 <p align="center">
-<a href="https://github.com/sardermdasif20/UARTDiag">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github" alt="Explore UARTDiag">
-</a>
+<a href="https://github.com/sardermdasif20/UARTDiag"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-007ACC?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore UARTDiag"></a>
 </p>
 
 </td>
 </tr>
 </table>
 
-### Networking & IoT applications
+### 🌐 Networking & IoT Applications
 
-| Project | What you can do |
-| --- | --- |
-| [Subnet Coach](https://github.com/sardermdasif20/subnet-coach) · Flutter | Plan an IPv4 network, check device addresses and gateways, and practice subnetting with a campus lab. The planner and exercises work without an API key. |
-| [Habitat](https://github.com/sardermdasif20/Habitat_app) · Flutter, ESP32, MQTT | Explore temperature and humidity by room on a sample floor plan, or connect an ESP32 sensor and set thresholds for alerts. |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🌐 Subnet Coach</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Networking-0969DA?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Networking">
+</p>
+
+<strong>IPv4 Network Planning & Learning</strong>
+
+<p>Plan an IPv4 network and practice subnetting with an interactive campus lab.</p>
+
+<ul>
+<li>IPv4 network planner</li>
+<li>Device address & gateway validation</li>
+<li>Exercises without an API key</li>
+</ul>
+
+<p><strong>Stack</strong><br>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+</p>
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/subnet-coach"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0969DA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore subnet-coach"></a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🌱 Habitat</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Internet%20of%20Things-2E8B57?style=for-the-badge&amp;logo=espressif&amp;logoColor=white" alt="Internet of Things">
+</p>
+
+<strong>Environmental Monitoring</strong>
+
+<p>Explore room-level temperature and humidity on a sample floor plan or connect an ESP32 sensor.</p>
+
+<ul>
+<li>Room-level environmental visualization</li>
+<li>ESP32 sensor integration</li>
+<li>Configurable alert thresholds</li>
+</ul>
+
+<p><strong>Stack</strong><br>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&amp;logo=espressif&amp;logoColor=white" alt="ESP32">
+<img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&amp;logo=mqtt&amp;logoColor=white" alt="MQTT">
+</p>
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/Habitat_app"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2E8B57?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Habitat_app"></a>
+</p>
+
+</td>
+</tr>
+</table>
+
+### 📱 More Applications
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">💳 Provision</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Personal%20Finance-B7791F?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Personal Finance">
+</p>
+
+<strong>Local-First Finance Companion</strong>
+
+<p>Track spending, compare prices and model savings in RON, EUR and USD.</p>
+
+<ul>
+<li>Spending tracking</li>
+<li>Price comparison</li>
+<li>Multi-currency savings scenarios</li>
+</ul>
+
+<p><strong>Stack</strong><br>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+</p>
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/Provision_app"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-B7791F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Provision_app"></a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🎵 Seraphon Music Player</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Audio%20%26%20Multimedia-8957E5?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Audio & Multimedia">
+</p>
+
+<strong>Adaptive Music Experience</strong>
+
+<p>A music player for web and Android with customizable dynamic themes and audio tools.</p>
+
+<ul>
+<li>Live radio & local music libraries</li>
+<li>10-band equalizer & crossfade</li>
+<li>Audio visualizers & dynamic themes</li>
+</ul>
+
+<p><strong>Stack</strong><br>
+<img src="https://img.shields.io/badge/Next.js-222222?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/React-087EA4?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&amp;logo=capacitor&amp;logoColor=white" alt="Capacitor">
+</p>
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/Seraphon-Music-Player"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-8957E5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Seraphon-Music-Player"></a>
+</p>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-### More applications
+### 🔭 Upcoming Project
 
-[Provision](https://github.com/sardermdasif20/Provision_app) is my local-first Flutter app for tracking spending, comparing prices, and modeling savings in RON, EUR, and USD.
-
-[Seraphon Music Player](https://github.com/sardermdasif20/Seraphon-Music-Player) is an adaptive music player for web and Android, featuring live radio, local music libraries, a 10-band equalizer, audio visualizers, crossfade, and customizable dynamic themes.
-
-**Stack:** Next.js · React · TypeScript · Web Audio API · Capacitor
-
-[Aerium](https://github.com/sardermdasif20/Aerium) · Upcoming project — repository currently awaiting its first code release.
+<a href="https://github.com/sardermdasif20/Aerium"><img src="https://img.shields.io/badge/Aerium-Awaiting%20first%20code%20release-8957E5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Aerium — awaiting first code release"></a>
 
 ### 💻 More Code
 
