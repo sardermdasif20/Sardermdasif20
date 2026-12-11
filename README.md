@@ -192,6 +192,12 @@ Decodes serial byte streams and checks frame lengths and CRCs. A built-in simula
 
 [Provision](https://github.com/sardermdasif20/Provision_app) is my local-first Flutter app for tracking spending, comparing prices, and modeling savings in RON, EUR, and USD.
 
+[Seraphon Music Player](https://github.com/sardermdasif20/Seraphon-Music-Player) is an adaptive music player for web and Android, featuring live radio, local music libraries, a 10-band equalizer, audio visualizers, crossfade, and customizable dynamic themes.
+
+**Stack:** Next.js · React · TypeScript · Web Audio API · Capacitor
+
+[Aerium](https://github.com/sardermdasif20/Aerium) · Upcoming project — repository currently awaiting its first code release.
+
 ### 💻 More Code
 
 [**C++ Playground**](https://github.com/sardermdasif20/cpp-playground) · Algorithms · Programming Experiments
