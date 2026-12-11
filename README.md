@@ -49,14 +49,20 @@ I like figuring out why a system behaved the way it did. My projects use authent
 
 ### ⚡ Quick Facts
 
-| | |
-|---|---|
+| | Focus & Experience |
+| :---: | :--- |
 | 🎓 | Information Engineering |
-| 📍 | Romania |
-| 🔐 | Cybersecurity |
-| 💻 | Python & C++ |
-| 🧪 | Testing & Debugging |
-| 🚀 | Building Projects |
+| 📍 | Bucharest, Romania |
+| 🔐 | Cybersecurity & Threat Detection |
+| 💻 | Python, C++ & TypeScript |
+| 📱 | Flutter, React & Next.js |
+| 🌐 | Computer Networks & IPv4 |
+| 🔌 | Embedded Systems, ESP32 & MQTT |
+| 📊 | Data Analytics & Dashboards |
+| 🎵 | Web Audio & Multimedia |
+| 🎮 | Games & Interactive Simulations |
+| 🧪 | Automated Testing & Debugging |
+| 🚀 | Building Practical Applications |
 
 </td>
 </tr>
