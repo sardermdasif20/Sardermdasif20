@@ -28,6 +28,18 @@
 
 ---
 
+## Engineering Profile
+
+I’m an Information Engineering student at POLITEHNICA University of Bucharest. My projects focus on making system behavior easier to investigate across security, embedded systems, and local-first applications.
+
+| Area | Selected work |
+| --- | --- |
+| Security analytics | [LogSentinel](https://github.com/sardermdasif20/LogSentinel) links suspicious sign-in patterns to the underlying authentication events and presents the findings in reports and a dashboard. |
+| Protocol diagnostics | [UARTDiag](https://github.com/sardermdasif20/UARTDiag) decodes UART frames, validates lengths and CRCs, and uses simulated faults to exercise the decoder without hardware. |
+| Local-first applications | [AERIUM](https://github.com/sardermdasif20/aerium-vibecoded-ai) connects a browser workspace to a local Python service, SQLite storage, and configurable AI providers. I directed the product and tested it on my PC, with Codex assisting implementation. |
+
+---
+
 ## 🧑‍💻 About Me
 
 <table>
