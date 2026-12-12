@@ -326,6 +326,12 @@ I like figuring out why a system behaved the way it did. My projects use authent
 
 <div align="center">
 
+### ✨ AERIUM · Public Source Release
+
+A local-first workspace for AI chat, documents, research, creative tools, and electronics. I directed the product and tested it on my PC, using Codex to build and refine it.
+
+[**Explore AERIUM**](https://github.com/sardermdasif20/aerium-vibecoded-ai) · [**Download source ZIP**](https://github.com/sardermdasif20/aerium-vibecoded-ai/archive/refs/heads/main.zip)
+
 ### 🔭 Upcoming Project
 
 <a href="https://github.com/sardermdasif20/Aerium"><img src="https://img.shields.io/badge/Aerium-Awaiting%20first%20code%20release-8957E5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Aerium — awaiting first code release"></a>
