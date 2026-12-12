@@ -28,18 +28,6 @@
 
 ---
 
-## Engineering Profile
-
-I’m an Information Engineering student at POLITEHNICA University of Bucharest. My projects focus on making system behavior easier to investigate across security, embedded systems, and local-first applications.
-
-| Area | Selected work |
-| --- | --- |
-| Security analytics | [LogSentinel](https://github.com/sardermdasif20/LogSentinel) links suspicious sign-in patterns to the underlying authentication events and presents the findings in reports and a dashboard. |
-| Protocol diagnostics | [UARTDiag](https://github.com/sardermdasif20/UARTDiag) decodes UART frames, validates lengths and CRCs, and uses simulated faults to exercise the decoder without hardware. |
-| Local-first applications | [AERIUM](https://github.com/sardermdasif20/aerium-vibecoded-ai) connects a browser workspace to a local Python service, SQLite storage, and configurable AI providers. I directed the product and tested it on my PC, with Codex assisting implementation. |
-
----
-
 ## 🧑‍💻 About Me
 
 <table>
@@ -334,15 +322,41 @@ I like figuring out why a system behaved the way it did. My projects use authent
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">✨ AERIUM</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Local--First%20AI-8957E5?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Local-first AI">
+</p>
+
+<strong>Local-First AI &amp; Productivity Workspace</strong>
+
+<p>A browser-based desktop for AI chat, documents, research, and creative tools. Built with Codex and tested on my PC.</p>
+
+<ul>
+<li>Connects to local models through Ollama or llama.cpp</li>
+<li>Moves chat replies into editable documents and tasks</li>
+<li>Stores workspace data locally in SQLite</li>
+</ul>
+
+<p><strong>Stack</strong><br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+</p>
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/aerium-vibecoded-ai"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-8957E5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore AERIUM"></a>
+· <a href="https://github.com/sardermdasif20/aerium-vibecoded-ai/archive/refs/heads/main.zip">Download source ZIP</a>
+</p>
+
+</td>
+</tr>
 </table>
 
 <div align="center">
-
-### ✨ AERIUM · Public Source Release
-
-A local-first workspace for AI chat, documents, research, creative tools, and electronics. I directed the product and tested it on my PC, using Codex to build and refine it.
-
-[**Explore AERIUM**](https://github.com/sardermdasif20/aerium-vibecoded-ai) · [**Download source ZIP**](https://github.com/sardermdasif20/aerium-vibecoded-ai/archive/refs/heads/main.zip)
 
 ### 🔭 Upcoming Project
 
