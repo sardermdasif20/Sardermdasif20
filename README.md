@@ -260,6 +260,34 @@ I like figuring out why a system behaved the way it did. My projects use authent
 </tr>
 </table>
 
+<table width="100%">
+<tr>
+<td valign="top">
+
+<h3 align="center">🔌 Trust Issues</h3>
+
+<strong>University IoT Project · POLITEHNICA University of Bucharest</strong>
+
+<p>An ESP32-S3 monitors room temperature, humidity, light, and motion. The gateway verifies signed USB telemetry, and the dashboard displays live readings, SQLite history, and acknowledged RGB LED commands.</p>
+
+<ul>
+<li>HMAC authentication and replay detection</li>
+<li>Live sensor dashboard and motion and low-light automation</li>
+<li>Built-in simulator for trying the dashboard without hardware</li>
+</ul>
+
+<p><strong>Stack</strong><br>
+ESP32-S3 · C++ · Python · FastAPI · React · TypeScript · SQLite
+</p>
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/trust-issues"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2E8B57?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Trust Issues"></a>
+</p>
+
+</td>
+</tr>
+</table>
+
 ### 📱 More Applications
 
 <table width="100%">
