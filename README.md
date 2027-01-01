@@ -195,6 +195,38 @@ I like figuring out why a system behaved the way it did. My projects use authent
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">🧠 SplitBrain</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Distributed%20Systems-FF4F00?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Distributed Systems">
+</p>
+
+<strong>Fault-Tolerant Raft Database with a Live 3D Control Room</strong>
+
+<p>Five copies of a database stay in agreement while you crash machines and cut the network between them. Built with Claude, with no outside libraries.</p>
+
+<ul>
+<li>Raft consensus, crash-safe storage & a consistency checker that catches wrong answers</li>
+<li>Seeded simulator that replays any failure exactly</li>
+<li>Interactive masterclass & presentation mode in the browser</li>
+</ul>
+
+<p><strong>Stack</strong><br>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/WebGL2-990000?style=flat-square&amp;logo=webgl&amp;logoColor=white" alt="WebGL2">
+</p>
+
+<p align="center">
+<a href="https://sardermdasif20.github.io/splitbrain/"><img src="https://img.shields.io/badge/LIVE%20DEMO-FF4F00?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open the SplitBrain live demo"></a>
+<a href="https://github.com/sardermdasif20/splitbrain"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-FF4F00?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore SplitBrain"></a>
+</p>
+
+</td>
+</tr>
 </table>
 
 ### 🌐 Networking & IoT Applications
@@ -389,6 +421,7 @@ ESP32-S3 · C++ · Python · FastAPI · React · TypeScript · SQLite
 ### 🔭 Upcoming Project
 
 <a href="https://github.com/sardermdasif20/Aerium"><img src="https://img.shields.io/badge/Aerium-Awaiting%20first%20code%20release-8957E5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Aerium — awaiting first code release"></a>
+<a href="https://github.com/sardermdasif20/honeymap"><img src="https://img.shields.io/badge/honeymap-Awaiting%20first%20code%20release-8957E5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="honeymap — awaiting first code release"></a>
 
 ### 💻 More Code
 
@@ -468,6 +501,25 @@ Experimental games across adventure, horror, action, and cybersecurity.
 <p align="center">
 <a href="https://github.com/sardermdasif20/ai-slop-project">
 <img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore game collection">
+</a>
+</p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">🎞️ ASCII ERA HOPPER</h3>
+
+**Animated ASCII Art Gallery**
+
+Twenty looping animations drawn from letters, numbers, and symbols, with settings from c. 1750 BCE to 2026 memes.
+
+**Python · Pillow · FFmpeg · HTML · JavaScript**
+
+<p align="center">
+<a href="https://github.com/sardermdasif20/ascii-era-hopper">
+<img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore ASCII Era Hopper">
 </a>
 </p>
 
