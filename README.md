@@ -16,6 +16,9 @@
   <a href="https://github.com/sardermdasif20/UARTDiag">
     <img src="https://img.shields.io/badge/Featured-UARTDiag-007ACC?style=for-the-badge&logo=cplusplus&logoColor=white" alt="UARTDiag">
   </a>
+  <a href="https://sardermdasif20.github.io/splitbrain/">
+    <img src="https://img.shields.io/badge/Live%20Demo-SplitBrain-FF4F00?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="SplitBrain live demo">
+  </a>
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+practical+cybersecurity+tools;Engineering+with+Python+%26+C%2B%2B;Learning+by+building%2C+testing+%26+debugging" alt="Animated introduction">
