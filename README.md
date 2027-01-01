@@ -259,6 +259,7 @@ I like figuring out why a system behaved the way it did. My projects use authent
 </p>
 
 <p align="center">
+<a href="https://sardermdasif20.github.io/subnet-coach/"><img src="https://img.shields.io/badge/LIVE%20DEMO-0969DA?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open the Subnet Coach live demo"></a>
 <a href="https://github.com/sardermdasif20/subnet-coach"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0969DA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore subnet-coach"></a>
 </p>
 
@@ -288,6 +289,7 @@ I like figuring out why a system behaved the way it did. My projects use authent
 </p>
 
 <p align="center">
+<a href="https://sardermdasif20.github.io/Habitat_app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-2E8B57?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open the Habitat live demo"></a>
 <a href="https://github.com/sardermdasif20/Habitat_app"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2E8B57?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Habitat_app"></a>
 </p>
 
@@ -350,6 +352,7 @@ ESP32-S3 · C++ · Python · FastAPI · React · TypeScript · SQLite
 </p>
 
 <p align="center">
+<a href="https://sardermdasif20.github.io/Provision_app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-B7791F?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open the Provision live demo"></a>
 <a href="https://github.com/sardermdasif20/Provision_app"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-B7791F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Provision_app"></a>
 </p>
 
@@ -428,7 +431,7 @@ ESP32-S3 · C++ · Python · FastAPI · React · TypeScript · SQLite
 
 ### 💻 More Code
 
-[**C++ Playground**](https://github.com/sardermdasif20/cpp-playground) · Algorithms · Programming Experiments
+[**C++ Playground**](https://github.com/sardermdasif20/cpp-playground) ([live demo](https://sardermdasif20.github.io/cpp-playground/)) · Algorithms · Programming Experiments
 
 </div>
 
@@ -449,6 +452,9 @@ Interactive cybersecurity simulation focused on SOC operations.
 **HTML · CSS · JavaScript**
 
 <p align="center">
+<a href="https://sardermdasif20.github.io/Cyber-Shift/">
+<img src="https://img.shields.io/badge/PLAY-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play CYBER SHIFT">
+</a>
 <a href="https://github.com/sardermdasif20/Cyber-Shift">
 <img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore CYBER SHIFT">
 </a>
@@ -466,6 +472,9 @@ Cybersecurity investigation game with defensive security missions.
 **HTML · CSS · JavaScript**
 
 <p align="center">
+<a href="https://sardermdasif20.github.io/Soul-Signal/">
+<img src="https://img.shields.io/badge/PLAY-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play SOUL SIGNAL">
+</a>
 <a href="https://github.com/sardermdasif20/Soul-Signal">
 <img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore SOUL SIGNAL">
 </a>
@@ -502,6 +511,9 @@ Experimental games across adventure, horror, action, and cybersecurity.
 **HTML5 · CSS · JavaScript · Three.js**
 
 <p align="center">
+<a href="https://sardermdasif20.github.io/ai-slop-project/">
+<img src="https://img.shields.io/badge/PLAY-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Enter the 3D arcade">
+</a>
 <a href="https://github.com/sardermdasif20/ai-slop-project">
 <img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore game collection">
 </a>
@@ -521,6 +533,9 @@ Twenty looping animations drawn from letters, numbers, and symbols, with setting
 **Python · Pillow · FFmpeg · HTML · JavaScript**
 
 <p align="center">
+<a href="https://sardermdasif20.github.io/ascii-era-hopper/">
+<img src="https://img.shields.io/badge/WATCH-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Watch the ASCII gallery">
+</a>
 <a href="https://github.com/sardermdasif20/ascii-era-hopper">
 <img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github" alt="Explore ASCII Era Hopper">
 </a>
