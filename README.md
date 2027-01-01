@@ -209,7 +209,7 @@ I like figuring out why a system behaved the way it did. My projects use authent
 
 <strong>Fault-Tolerant Raft Database with a Live 3D Control Room</strong>
 
-<p>Five copies of a database stay in agreement while you crash machines and cut the network between them. Built with Claude, with no outside libraries.</p>
+<p>Five copies of a database stay in agreement while you crash machines and cut the network between them. It uses no outside libraries.</p>
 
 <ul>
 <li>Raft consensus, crash-safe storage & a consistency checker that catches wrong answers</li>
