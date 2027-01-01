@@ -82,6 +82,8 @@ I like figuring out why a system behaved the way it did. My projects use authent
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
 <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
 <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
 
 ### Tools
@@ -91,6 +93,8 @@ I like figuring out why a system behaved the way it did. My projects use authent
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest">
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
 
 </div>
 
@@ -213,7 +217,8 @@ I like figuring out why a system behaved the way it did. My projects use authent
 
 <ul>
 <li>Raft consensus, crash-safe storage & a consistency checker that catches wrong answers</li>
-<li>Seeded simulator that replays any failure exactly</li>
+<li>Counters that stay exact when many clients add at once, even if messages get lost</li>
+<li>Seeded simulator that replays any failure exactly: 3,000 simulated disasters and 1.18 million operations with no wrong answers</li>
 <li>Interactive masterclass & presentation mode in the browser</li>
 </ul>
 
@@ -506,7 +511,7 @@ Cybersecurity investigation game with defensive security missions.
 
 **Browser Game Collection**
 
-Experimental games across adventure, horror, action, and cybersecurity.
+Experimental games across adventure, horror, action, and cybersecurity. Seven browser games and a Python simulation, in a 3D arcade you can walk around.
 
 **HTML5 · CSS · JavaScript · Three.js**
 
