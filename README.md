@@ -237,6 +237,45 @@ I like figuring out why a system behaved the way it did. My projects use authent
 </tr>
 </table>
 
+### 📊 Data Engineering & Data Science
+
+<table width="100%">
+<tr>
+<td valign="top">
+
+<h3 align="center">🌋 HYPEQUAKE</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Data%20Science-C9341C?style=for-the-badge&amp;logo=wikipedia&amp;logoColor=white" alt="Data Science">
+</p>
+
+<strong>Every Viral Moment of 2026, Treated as an Earthquake</strong>
+
+<p>Measures how big each story was, how fast it was forgotten, and how much of the attention looks automated. A year of Wikipedia reading data, shown as a 3D city.</p>
+
+<ul>
+<li>Data pipeline & SQL database with 469,385 rows and automatic quality checks</li>
+<li>Bot detector tested against the choices of Wikipedia's own volunteers</li>
+<li>Heap, trie, Count-Min Sketch & graph search written from scratch</li>
+<li>Scrolling 3D story, charts, lessons & a page on where the methods fail</li>
+</ul>
+
+<p><strong>Stack</strong><br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/WebGL2-990000?style=flat-square&amp;logo=webgl&amp;logoColor=white" alt="WebGL2">
+</p>
+
+<p align="center">
+<a href="https://sardermdasif20.github.io/hypequake/"><img src="https://img.shields.io/badge/LIVE%20DEMO-C9341C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open the HYPEQUAKE live demo"></a>
+<a href="https://github.com/sardermdasif20/hypequake"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-C9341C?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore HYPEQUAKE"></a>
+</p>
+
+</td>
+</tr>
+</table>
+
 ### 🌐 Networking & IoT Applications
 
 <table width="100%">
