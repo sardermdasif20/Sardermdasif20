@@ -235,6 +235,36 @@ I like figuring out why a system behaved the way it did. My projects use authent
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">🖥️ Triage Desk</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/IT%20Operations-3B6C51?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="IT Operations">
+</p>
+
+<strong>IT Incident Response &amp; Service Monitoring Dashboard</strong>
+
+<p>Try the outage-to-recovery workflow in your browser. The demo gives each visitor a sample incident queue and a service they can stop and restart.</p>
+
+<ul>
+<li>Incident reports, alert grouping, and a timestamped activity timeline</li>
+<li>Health checks that open an incident on failure and resolve it on recovery</li>
+<li>Interactive 3D server rack with drag-and-throw physics and collision effects</li>
+</ul>
+
+<p><strong>Stack</strong><br>
+Python · FastAPI · SQLite · JavaScript · Three.js · Cannon-es
+</p>
+
+<p align="center">
+<a href="https://sardermdasif20.github.io/triage-desk/"><img src="https://img.shields.io/badge/LIVE%20DEMO-3B6C51?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Open the Triage Desk live demo"></a>
+<a href="https://github.com/sardermdasif20/triage-desk"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-3B6C51?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Triage Desk"></a>
+</p>
+
+</td>
+</tr>
 </table>
 
 ### 📊 Data Engineering & Data Science
